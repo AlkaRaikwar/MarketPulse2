@@ -1,0 +1,9 @@
+KARAT ERP - PRODUCT BROCHURE
+============================
+ERP software for jewellery manufacturers, wholesalers and retailers.
+
+Modules: Inventory | Manufacturing and karigar job work | Retail POS | Wholesale | Accounts and GST
+Pricing: Starter Rs 2,999/month | Growth Rs 7,999/month | Enterprise on request
+
+Contact: sales@karaterp.example
+(This is a fictional product created for the MarketPulse demonstration website.)
